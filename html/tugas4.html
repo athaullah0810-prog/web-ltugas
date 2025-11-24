@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Login | noval</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        background: linear-gradient(135deg, #74abe2, #5563de);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .form-container {
+        background: #fff;
+        padding: 40px 30px;
+        border-radius: 15px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3),
+          0 0 0 10px rgba(255, 255, 255, 0.1);
+        width: 100%;
+        max-width: 400px;
+        perspective: 1000px;
+        transform-style: preserve-3d;
+        transition: transform 0.5s ease, box-shadow 0.5s ease;
+      }
+
+      .form-container:hover {
+        transform: rotateY(10deg) rotateX(5deg) translateZ(10px);
+        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4),
+          0 0 0 10px rgba(255, 255, 255, 0.1);
+      }
+
+      .form-container h1 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #333;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+      }
+
+      .form-group {
+        margin-bottom: 15px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .form-group label {
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #555;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        font-size: 14px;
+        transition: all 0.3s ease;
+        box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+      }
+
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        border-color: #007bff;
+        box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+        outline: none;
+      }
+
+      .radio-group,
+      .checkbox-group {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .form-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 20px;
+      }
+
+      .form-actions input[type="submit"],
+      .form-actions button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .form-actions input[type="submit"] {
+        background: linear-gradient(135deg, #5563de, #74abe2);
+        color: #fff;
+      }
+
+      .form-actions input[type="submit"]:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      .form-actions button {
+        background: #ccc;
+        color: #333;
+      }
+
+      .form-actions button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="form-container">
+      <h1>Form data</h1>
+      <form>
+        <div class="form-group">
+          <label for="Nama">nama lengkap</label>
+          <input
+            type="text"
+            id="Nama"
+            name="Nama_lengkap"
+            placeholder="Isi dengan nama lengkap"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="Password">Password</label>
+          <input
+            type="password"
+            id="Password"
+            name="Password"
+            placeholder="Isi dengan password"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="Email">Email</label>
+          <input
+            type="email"
+            id="Email"
+            name="Email"
+            placeholder="Isi dengan email"
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Jenis Kelamin</label>
+          <div class="radio-group">
+            <label
+              ><input type="radio" name="Jenkel" value="L" /> Laki-Laki</label
+            >
+            <label
+              ><input type="radio" name="Jenkel" value="P" checked />
+              Perempuan</label
+            >
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="Jurusan">Jurusan</label>
+          <select id="Jurusan" name="Jurusan">
+            <option value="1">Teknik Sepeda Motor</option>
+            <option value="2">Rekayasa Perangkat Lunak</option>
+            <option value="3">Teknik Komputer dan Jaringan</option>
+            <option value="4">Farmasi Klinis dan Komunitas</option>
+            <option value="5">Tata Boga</option>
+            <option value="6">Akuntansi & Keuangan Lembaga</option>
+            <option value="7">Otomatisasi & Tata Kelola Perkantoran</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Hobby Anda</label>
+          <div class="checkbox-group">
+            <label
+              ><input type="checkbox" name="Hobby" value="1" /> Traveling</label
+            >
+            <label
+              ><input type="checkbox" name="Hobby" value="2" /> Sport</label
+            >
+            <label
+              ><input type="checkbox" name="Hobby" value="3" /> Kuliner</label
+            >
+            <label
+              ><input type="checkbox" name="Hobby" value="4" /> Nonton</label
+            >
+            <label
+              ><input type="checkbox" name="Hobby" value="5" /> Music</label
+            >
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="Hp">Nomer HP</label>
+          <input type="number" id="Hp" name="Hp" required />
+        </div>
+
+        <div class="form-actions">
+          <input type="submit" value="Kirim" />
+          <button type="reset">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

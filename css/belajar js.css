@@ -1,0 +1,54 @@
+/* MODE TERANG (gambar 1) */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("../img/wallpaper.jpeg ");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 30px;
+  background: rgba(255,255,255,0.7);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Tombol */
+button {
+  padding: 12px 20px;
+  margin-top: 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* ---- MODE GELAP (gambar 2) ---- */
+.dark-mode {
+  background-image: url("../img/WhatsApp\ Image\ 2025-09-21\ at\ 02.07.08.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+.dark-mode .container {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+}
